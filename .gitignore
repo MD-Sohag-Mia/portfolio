@@ -1,0 +1,27 @@
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary Files
+*.tmp
+*.log
+.cache/
+
+# Placeholder Text Files (keep actual images only)
+*.txt
+
+# Node modules (if any build process is added later)
+node_modules/
+package-lock.json
+
+# Build files (if any)
+dist/
+build/
